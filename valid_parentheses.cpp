@@ -26,7 +26,11 @@ bool isValid(string s) {
         }
     }
 
+    if(st.empty()) // Fixes Stack check 
     return true;
+
+    else 
+    return false;
 }
 
 int main() {
